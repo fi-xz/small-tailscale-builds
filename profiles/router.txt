@@ -1,0 +1,39 @@
+# Feature profile "router"
+#
+# Purpose: a Linux router running Tailscale as an exit node, a subnet router,
+# and a client of other subnet routers (accept-routes), with kernel TUN and
+# iptables (legacy or nft-backed via the iptables binary).
+#
+# Format: one feature name per line, from `go run ./cmd/featuretags --list`
+# in the upstream tree. '#' starts a comment. The build resolves transitive
+# dependencies with `featuretags --min --add=<these>`; every other feature
+# gets a ts_omit_<name> tag. Unknown names fail the build.
+
+# Exit node: offer and use
+advertiseexitnode
+useexitnode
+
+# Subnet routes: offer and accept
+advertiseroutes
+useroutes
+
+# Kernel TUN + system routing table / iptables rules
+osrouter
+iptables
+
+# Direct connections (STUN, disco) and NAT-PMP/PCP/UPnP port mapping
+nattraversal
+portmapper
+
+# Embedded Let's Encrypt roots: some targets ship no CA bundle
+bakedroots
+
+# MagicDNS and system DNS configuration (--accept-dns)
+dns
+
+# The `tailscale` CLI linked into tailscaled (selected by argv[0])
+cli
+
+# IPN notification bus: lets `tailscale up` wait for login and print the
+# auth URL (without it, `up` returns immediately)
+ipnbus

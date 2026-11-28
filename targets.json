@@ -1,0 +1,15 @@
+[
+  { "name": "linux-amd64",            "goarch": "amd64",    "env": {},                      "qemu": "",            "qemu_cpu": "",         "upx": true,  "max_kib": 18432 },
+  { "name": "linux-386",              "goarch": "386",      "env": {},                      "qemu": "i386",        "qemu_cpu": "",         "upx": true,  "max_kib": 17408 },
+  { "name": "linux-arm64",            "goarch": "arm64",    "env": {},                      "qemu": "aarch64",     "qemu_cpu": "",         "upx": true,  "max_kib": 16384 },
+  { "name": "linux-armv5",            "goarch": "arm",      "env": { "GOARM": "5" },        "qemu": "arm",         "qemu_cpu": "arm926",   "upx": true,  "max_kib": 17408 },
+  { "name": "linux-armv6",            "goarch": "arm",      "env": { "GOARM": "6" },        "qemu": "arm",         "qemu_cpu": "arm1176",  "upx": true,  "max_kib": 17408 },
+  { "name": "linux-armv7",            "goarch": "arm",      "env": { "GOARM": "7" },        "qemu": "arm",         "qemu_cpu": "cortex-a7","upx": true,  "max_kib": 17408 },
+  { "name": "linux-mips-softfloat",   "goarch": "mips",     "env": { "GOMIPS": "softfloat" },"qemu": "mips",       "qemu_cpu": "24Kc",     "upx": true,  "max_kib": 19456 },
+  { "name": "linux-mipsle-softfloat", "goarch": "mipsle",   "env": { "GOMIPS": "softfloat" },"qemu": "mipsel",     "qemu_cpu": "24Kc",     "upx": true,  "max_kib": 19456 },
+  { "name": "linux-mips64",           "goarch": "mips64",   "env": {},                      "qemu": "mips64",      "qemu_cpu": "",         "upx": false, "max_kib": 19456 },
+  { "name": "linux-mips64le",         "goarch": "mips64le", "env": {},                      "qemu": "mips64el",    "qemu_cpu": "",         "upx": false, "max_kib": 19456 },
+  { "name": "linux-riscv64",          "goarch": "riscv64",  "env": {},                      "qemu": "riscv64",     "qemu_cpu": "",         "upx": true, "max_kib": 16384 },
+  { "name": "linux-ppc64le",          "goarch": "ppc64le",  "env": {},                      "qemu": "ppc64le",     "qemu_cpu": "",         "upx": true,  "max_kib": 17408 },
+  { "name": "linux-loong64",          "goarch": "loong64",  "env": {},                      "qemu": "loongarch64", "qemu_cpu": "",         "upx": false, "max_kib": 17408 }
+]
