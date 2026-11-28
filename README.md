@@ -187,5 +187,8 @@ goes in `UPX_BIN`, not `UPX`: upx reads `$UPX` as extra command-line options.
 
 ## License
 
-The distributed binaries are Tailscale, under Tailscale's BSD-3-Clause license
-(included in every archive).
+- The build scripts, workflow and profiles in this repository: MIT, see
+  [`LICENSE`](LICENSE).
+- The distributed binaries are Tailscale, under Tailscale's BSD-3-Clause
+  license, which is included in every archive. This repository's MIT license
+  does not apply to them.
